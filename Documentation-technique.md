@@ -17,7 +17,7 @@ Afin de pouvoir générer une documentation de chaque endpoint de l'API REST, no
   <img src="https://github.com/vaz8u/prodLogicielle/assets/59067368/08be223c-b28e-4066-b20e-5d7bedcbd3c5" width="75%">
 <p>
 <p align="center">
-  <img src="https://github.com/vaz8u/prodLogicielle/assets/59067368/3f3635c4-b3a9-4c9d-a04c-37aad992529f" width="75%">
+  <img src="https://github.com/vaz8u/prodLogicielle/assets/59067368/3f3635c4-b3a9-4c9d-a04c-37aad992529f" width="50%">
 <p>
 
 # Pipeline
