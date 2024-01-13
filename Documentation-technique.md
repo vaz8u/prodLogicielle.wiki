@@ -1,9 +1,12 @@
 # API REST
 
 Afin de pouvoir générer une documentation de chaque endpoint de l'API REST, nous utilisons Swagger. En local, la documentation est accessible à l'URL "http://localhost:8080/swagger-ui/".
+<details>
+<summary>Interface Swagger</summary>
 <p align="center">
   <img src="https://github.com/vaz8u/prodLogicielle/assets/59067368/a44e9569-95f2-4bd1-a330-c3e709f18de2" width="75%">
 <p>
+</details>
 <p align="center">
   <img src="https://github.com/vaz8u/prodLogicielle/assets/59067368/eb9fdd31-c8d9-445e-8f12-d8f24a8d4a52" width="75%">
 <p>
