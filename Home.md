@@ -4,11 +4,11 @@ Bienvenue dans la documentation de My Survey. Cette page contient un sommaire po
 
 ## [Documentation technique](https://github.com/vaz8u/prodLogicielle/wiki/Documentation-technique/)
 
-## Documentation fonctionnelle
+## [Documentation fonctionnelle](https://github.com/vaz8u/prodLogicielle/wiki/Documentation-fonctionnelle/)
 
-## Journal de bord
+## [Journal de bord](https://github.com/vaz8u/prodLogicielle/wiki/Journal-de-bord/)
 
-## Rapports
+## [Rapports](https://github.com/vaz8u/prodLogicielle/wiki/Rapports/)
 
 
 
