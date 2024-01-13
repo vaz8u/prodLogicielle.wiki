@@ -7,12 +7,18 @@ Afin de pouvoir générer une documentation de chaque endpoint de l'API REST, no
   <img src="https://github.com/vaz8u/prodLogicielle/assets/59067368/a44e9569-95f2-4bd1-a330-c3e709f18de2" width="75%">
 <p>
 </details>
+<details>
+<summary>API Commentaire</summary>
 <p align="center">
   <img src="https://github.com/vaz8u/prodLogicielle/assets/59067368/eb9fdd31-c8d9-445e-8f12-d8f24a8d4a52" width="75%">
 <p>
+</details>
+<details>
+<summary>API DateSondage</summary>
 <p align="center">
   <img src="https://github.com/vaz8u/prodLogicielle/assets/59067368/7412c3c5-4115-4d0f-856a-3ecc9736f388" width="75%">
 <p>
+</details>
 <p align="center">
   <img src="https://github.com/vaz8u/prodLogicielle/assets/59067368/619ad8b2-b4c0-4f3a-ac71-cfdc80641deb" width="75%">
 <p>
