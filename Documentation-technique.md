@@ -11,4 +11,4 @@ Afin de pouvoir générer une documentation de chaque endpoint de l'API REST, no
 
 # Pipeline
 
-documentation technique de la pipeline
+Pour la pipeline, nous avons décidé d'utiliser Github Actions. Nous utilisons SonarCloud pour vérfier automatiquement notre code. Afin de récupérer les informations de coverage, la pipeline récupère un rapport généré automatiquement par Jacoco à chaque push. La quality gate ne passe que si 80% du code total de l'application est couvert par les tests.
