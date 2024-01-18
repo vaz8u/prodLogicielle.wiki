@@ -51,3 +51,10 @@ Voici les différentes étapes composants notre pipeline :
 - build et push automatique sur Docker
 
 # Tests
+## Tests unitaires
+
+## Tests e2e
+
+## Tests d'intégration
+
+## Tests de Vulnérabilité
