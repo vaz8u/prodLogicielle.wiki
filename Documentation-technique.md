@@ -49,3 +49,5 @@ Voici les différentes étapes composants notre pipeline :
 - publication d'un badge de code coverage Jacoco à chaque merge vers la branche develop dans le readme
 - tests de mutation pitest
 - build et push automatique sur Docker
+
+# Tests
