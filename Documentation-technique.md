@@ -37,3 +37,15 @@ Afin de pouvoir générer une documentation de chaque endpoint de l'API REST, no
   <img src="https://github.com/vaz8u/prodLogicielle/assets/59067368/3f3635c4-b3a9-4c9d-a04c-37aad992529f" width="50%">
 <p>
 </details>
+
+# Pipeline
+
+Pour la pipeline, nous avons décidé d'utiliser Github Actions. Nous avons fait ce choix car nous avions déjà pu utiliser cet outil pour différents projets. De plus nous avons l'habitude d'utiliser Github pour le versionning de nos projets.
+Le workflow est déclenché à chaque push ou merge sur la branche develop afin de fournir une intégration continue pour le projet MySurvey.
+
+Voici les différentes étapes composants notre pipeline :
+- tests SonarCloud pour détecter les vulnérabilités dans notre code
+- tests lancés automatiquement (tests unitaires, d'intégration, et end to end)
+- publication d'un badge de code coverage Jacoco à chaque merge vers la branche develop dans le readme
+- tests de mutation pitest
+- build et push automatique sur Docker
