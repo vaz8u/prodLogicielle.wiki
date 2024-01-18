@@ -1,4 +1,12 @@
-# DONE
+# Introduction
+
+# Planification
+
+# Décisions prises
+
+# Collaboration et Communication
+
+# Réalisations
 - Création d'un repository github (branche main et develop)
 - Mise en place d'une pipeline Github Actions avec Sonarcloud
 - Sonarlint sur les IDE des développeurs
@@ -9,7 +17,7 @@
 - Utilisation de pitest pour gérer les mutations de code
 - Utilisation de Docker
 
-# TODO
+# Perspectives
 
 - Création de tests d'intégration
 - Création de tests e2e
