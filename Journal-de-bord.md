@@ -1,6 +1,6 @@
 # Introduction
 
-Le projet consiste à documenter et assurer la CICD d'une API Springboot de création de sondages en ligne
+Le projet consiste à documenter et assurer la CICD d'une API Springboot de création de sondage en ligne.
 
 # Planification
 
