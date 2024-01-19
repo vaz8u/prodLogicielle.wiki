@@ -1,3 +1,3 @@
-# Introduction et objectif
+# Prérequis
 
 # Exemples d'utilisation
