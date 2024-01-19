@@ -7,7 +7,7 @@ Le projet consiste à documenter et assurer la CICD d'une API Springboot de cré
 ## Nos premières réflexions sur la planification du projet.
 
 Une des spécifications du cahier des charges était de réaliser des tests unitaires, d'intégration, et e2e. Une des premières interrogations à laquelle nous avons dû répondre était l'ordre et la manière de réaliser ces tests.
-Nous avons pris la décision de réaliser tous les tests unitaires, puis tous les tests d'intégration, puis tous les tests e2e. Nous avons choisi cette procédure car cela permet de réaliser des tests d'intégration (qui peuvent tester plusieurs méthodes) sur des méthodes déjà testés unitairement.
+Nous avons pris la décision de réaliser tous les tests unitaires, puis tous les tests d'intégration, puis tous les tests e2e. Nous avons choisi cette procédure car cela permet de s'assurer que nous réalisons des tests d'intégration (qui peuvent tester plusieurs méthodes) sur des méthodes déjà testés unitairement.
 
 ## Quels défis avons nous anticipés ?
 
