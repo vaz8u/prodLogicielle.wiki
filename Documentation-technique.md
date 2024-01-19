@@ -88,3 +88,5 @@ Nous avons utilisé JUnit afin de réaliser ces tests. Nous avons décidé de ne
 ## Tests de Vulnérabilité
 
 # Docker
+
+Le projet contient un fichier Docker ainsi qu'un docker-compose qui crée 2 images docker. La documentation est sur le hub docker.
