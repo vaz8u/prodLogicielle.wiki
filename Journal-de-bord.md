@@ -17,8 +17,6 @@ Une des spécifications du cahier des charges était de déployer publiquement l
 
 Nous avons décidé d'utiliser le wiki Github pour réaliser notre documentation. En effet, étant donné que nous utilisons Github pour le versioning de fichiers et Github Actions pour la pipeline, centraliser la documentation dans le wiki permet d'avoir tout ce qui est relatif au projet directement dans Github. Cela présente l'avantage de pouvoir trouver facilement la documentation et permet également une intégration possible avec Github Actions. Par exemple il est possible d'afficher des badges de coverage mis à jour automatiquement par le workflow Github Actions, directement dans les pages du wiki.
 
-# Décisions prises
-
 # Collaboration et Communication
 
 Afin de pouvoir collaborer efficacement pendant le développement de ce projet nous avons décidé d'utiliser Github avec ses fonctionnalités d'issues, de branches, de pull requests, de reviews,... Cela nous a permis au début du projet de découper toutes les spécifications du cahier des charges en différentes issues. Une fois ceci fait, il nous est aisé de nous répartir les tâches et créer une branche pour chaque issue dans le but de pouvoir travailler en parallèle efficacement.
