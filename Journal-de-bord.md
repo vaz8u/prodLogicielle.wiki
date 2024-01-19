@@ -4,6 +4,12 @@ Le projet consiste à documenter et assurer la CICD d'une API Springboot de cré
 
 # Planification
 
+## Nos premières réflexions sur la planification du projet.
+
+## Quels défis avons nous anticipés ?
+
+## Comment avons-nous décidé de structurer notre documentation technique et fonctionnelle ?
+
 # Décisions prises
 
 # Collaboration et Communication
