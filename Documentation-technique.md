@@ -66,6 +66,16 @@ Le rapport est disponible dans l'onglet [Rapports](https://github.com/vaz8u/prod
 
 ## Tests e2e
 
+Les tests E2E (End-to-End) jouent un rôle crucial dans la validation du bon fonctionnement global de l'application, en simulant le parcours complet d'un utilisateur à travers l'ensemble du système. Dans notre cas à nous pour le projet, les tests sont conçus pour garantir l'intégrité et les performances de l'API REST.
+L'utilisation de Swagger a été très important pour les tests e2e, il nous a permis de créer plus facilement et rapidement les tests, et aussi il nous a permis de vérifier que les tests e2e ont été correctement conçus et testés.
+
+Nous avons donc utilisé JUnit 5 en combinaison de Rest Assured pour automatiser ces tests, qui est conçu pour tester les services REST et simplifie les vérifications des réponses, il offre donc une approche efficace pour les tests e2e.
+
+Chaque fichier de test e2e contient un seul test qui explore toutes les combinaisons possibles des API correspondant, ce qui assure une validation complète de l'ensemble du système pour chaque API.
+
+Suite à des tests, nous avons identifié un problème commun dans les méthodes de mise à jour (update) de SondageService.java ainsi que de CommentaireService.java, ces 2 méthodes utilisaient le même procédé, c'est-à-dire que chaque méthode modifiait l'objet fourni en paramètre sans pour autant prendre en compte les propriétés de l'objet. Nous avons donc modifié ces méthodes pour qu'il prenne en compte la mise à jour des propriétés des objets passés en paramètres.
+
+
 ## Tests d'intégration
 
 Les tests d'intégrations ont été compliqués à réaliser car ils se rapprochent énormément des tests unitaire et des tests e2e dans le cas d'une API REST. Nous avons donc décidé de réaliser des tests uniquement sur les services afin de vérifier le résultats des méthodes.
