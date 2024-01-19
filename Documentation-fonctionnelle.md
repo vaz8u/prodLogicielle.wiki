@@ -13,5 +13,3 @@ Dans le fichier application-local.properties, mettre la ligne suivante :
 spring.datasource.url=jdbc:postgresql://prodlogicielle-db-1:5432/db
 
 Avec "prodlogicielle" le nom du container généré.
-
-# Exemples d'utilisation
