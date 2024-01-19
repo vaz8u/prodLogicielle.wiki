@@ -25,3 +25,6 @@ Le pipeline comprend le SonarCloud Scanner pour Maven. L'analyse fournit des inf
 
 ## Github Actions Workflow
 Le workflow est déclenché automatiquement sur les événements pertinents et fournit une intégration continue pour le projet MySurvey.
+
+## Formateur de code
+Nous avons décidé de tous travailler sur Intellij Idea pour plus de simplicité. Nous avons créé un fichier .editorConfig qui permet de fromatter le code du projet selon un standard définit par ce fichier. Ce formattage de code est réalisé manuellement et nous avions commencé à regarder pour intégrer une pipeline github actions afin de formatter ce code automatiquement. ([https://github.com/marketplace/actions/editorconfig-action](https://github.com/marketplace/actions/editorconfig-action)) 
