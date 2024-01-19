@@ -11,6 +11,8 @@ Nous avons pris la décision de réaliser tous les tests unitaires, puis tous le
 
 ## Quels défis avons nous anticipés ?
 
+Une des spécifications du cahier des charges était de déployer publiquement l'API. Nous avions initialement prévu de déployer publiquement l'API en utilisant la plateforme Heroku. Cependant, depuis le 28 novembre 2022 les offres gratuites de la plateforme n'existe plus. Il nous faut donc trouver une alternative gratuite.
+
 ## Comment avons-nous décidé de structurer notre documentation technique et fonctionnelle ?
 
 # Décisions prises
