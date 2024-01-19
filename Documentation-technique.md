@@ -81,7 +81,9 @@ Suite à des tests, nous avons identifié un problème commun dans les méthodes
 Les tests d'intégrations ont été compliqués à réaliser car ils se rapprochent énormément des tests unitaire et des tests e2e dans le cas d'une API REST. Nous avons donc décidé de réaliser des tests uniquement sur les services afin de vérifier le résultats des méthodes.
 La différence avec les tests unitaires réalisés est que les résultats des repositories ne sont pas mockés. Nous appliquons alors une annotation `@Transactional` afin que les données ne soient pas persistées dans la base de données et ainsi de ne pas la polluer avec des données de test.
 
-Au cours des tests réalisés, nous avons du modifier la fonction `getById` dans la classe `Participant Service`. Cette méthode utilisait la fonction `getById` du repository. Cependant cette fonction renvoyait une référence d'un Proxy hibernate, ce qui ne nous convenait pas car on ne peut pas tester que l'objet était `null`. Nous avons donc modifié cette méthode par `findById` qui renvoie un `Optional` et ainsi, nous pouvons renvoyer un `null` si l'objet n'est pas trouvé.
+Au cours des tests réalisés, nous avons du modifier la fonction `getById` dans toutes les classes de Service qui implémentaient la fonctionanlité `getById`. Cette méthode utilisait la fonction `getById` du repository. Cependant cette fonction renvoyait une référence d'un Proxy hibernate, ce qui ne nous convenait pas car on ne peut pas tester que l'objet était `null`. Nous avons donc modifié cette méthode par `findById` qui renvoie un `Optional` et ainsi, nous pouvons renvoyer un `null` si l'objet n'est pas trouvé.
+
+Nous avons utilisé JUnit afin de réaliser ces tests. Nous avons décidé de ne pas tester les controlleurs car leur logique de code était trop faible. Ainsi les tests e2e allaient retester les même fonctionalités que si nous avions réalisé des tests d'intégration dessus.
 
 ## Tests de Vulnérabilité
 
