@@ -13,7 +13,9 @@ Nous avons pris la décision de réaliser tous les tests unitaires, puis tous le
 
 Une des spécifications du cahier des charges était de déployer publiquement l'API. Nous avions initialement prévu de déployer publiquement l'API en utilisant la plateforme Heroku. Cependant, depuis le 28 novembre 2022 les offres gratuites de la plateforme n'existe plus. Il nous faut donc trouver une alternative gratuite.
 
-## Comment avons-nous décidé de structurer notre documentation technique et fonctionnelle ?
+## Comment avons-nous décidé de structurer notre documentation ?
+
+Nous avons décidé d'utiliser le wiki Github pour réaliser notre documentation. En effet, étant donné que nous utilisons Github pour le versioning de fichiers et Github Actions pour la pipeline, centraliser la documentation dans le wiki permet d'avoir tout ce qui est relatif au projet directement dans Github. Cela présente l'avantage de pouvoir trouver facilement la documentation et permet également une intégration possible avec Github Actions. Par exemple il est possible d'afficher des badges de coverage mis à jour automatiquement par le workflow Github Actions, directement dans les pages du wiki.
 
 # Décisions prises
 
