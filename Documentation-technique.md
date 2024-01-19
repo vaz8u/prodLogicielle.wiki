@@ -52,6 +52,17 @@ Voici les différentes étapes composants notre pipeline :
 
 # Tests
 ## Tests unitaires
+Les tests unitaires sont essentiels, ils garantissent que les unités individuelles de code fonctionnent comme prévu. Dans notre projet Java Spring Boot, nous utilisons le cadre de test **JUnit 5** et **Mockito** pour écrire et exécuter nos tests unitaires.
+
+Nous utilisons **@Mock** pour créer des représentations factices des différentes classes. Nous utilisons ensuite **@InjectMocks** pour injecter ces simulacres dans l’instance que nous testons.
+
+Dans chaque méthode de test, nous définissons le comportement attendu de nos Mocks avec `when(...).thenReturn(...).` Ensuite, nous appelons la méthode que nous testons sur l'instance. Enfin, nous vérifions que les bonnes méthodes ont été appelées sur nos simulacres avec `verify(..., times(...)).method(...).`
+
+Nous avons exclus les classes contenues dans le dossier configurations car ces fichiers ne font pas parti de la logique métier du projet, ainsi que le fichier de lancement de l'application `MySurveyApplication.java` car elle ne fait pas non plus partie de la logique métier, ce n'est que le fichier de démarrage de l'application.
+Ainsi les tests sont focalisés sur les méthodes métiers et le % de coverage des tests n'est pas biaisé.
+
+A ce jour, (version 1.0.0), il y a un coverage de 100%.
+Le rapport est disponible dans l'onglet [Rapports](https://github.com/vaz8u/prodLogicielle/wiki/Rapports#tests-unitaires).
 
 ## Tests e2e
 
