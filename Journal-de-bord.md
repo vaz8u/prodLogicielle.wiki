@@ -28,12 +28,15 @@ Afin de pouvoir collaborer efficacement pendant le développement de ce projet n
 - Créations des tests unitaires
 - Documentation de l'API grâce à Swagger
 - Code coverage avec Jacoco (intégré dans la pipeline) : 80% de code coverage requis
-- Affichage automatique d'un badge dans le readme indiquant le code coverage
+- Affichage automatique d'un badge dans le Readme indiquant le code coverage
+- Lecture des rapports de tests de Jacoco & Pitest avec les Github Pages
 - Utilisation de pitest pour gérer les mutations de code
 - Utilisation de Docker
+  - Déploiement des images de la base de données et du projet sur un hub docker
 
 # Perspectives
 
 - Création de tests d'intégration
 - Création de tests e2e
-- Déploiement public
+- Déploiement public : 
+Pour faire un déploiement public, notre première solution à été d'utiliser Microsoft Azure, mais après avoir essayé différentes solutions possibles avec cet outil, nous avons conclus qu'il n'est pas possible de le faire gratuitement.
