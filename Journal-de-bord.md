@@ -27,7 +27,7 @@ Afin de pouvoir collaborer efficacement pendant le développement de ce projet n
 - Sonarlint sur les IDE des développeurs
 - Créations des tests unitaires
 - Documentation de l'API grâce à Swagger
-- Code coverage avec Jococo (intégré dans la pipeline) : 80% de code coverage requis
+- Code coverage avec Jacoco (intégré dans la pipeline) : 80% de code coverage requis
 - Affichage automatique d'un badge dans le readme indiquant le code coverage
 - Utilisation de pitest pour gérer les mutations de code
 - Utilisation de Docker
