@@ -7,7 +7,7 @@ Bienvenue dans la documentation de My Survey. Cette page contient un sommaire po
 - [API REST](https://github.com/vaz8u/prodLogicielle/wiki/Documentation-technique#api-rest)
 - [Pipeline](https://github.com/vaz8u/prodLogicielle/wiki/Documentation-technique#pipeline)
 - [Tests](https://github.com/vaz8u/prodLogicielle/wiki/Documentation-technique#tests)
-- [Docker]((https://github.com/vaz8u/prodLogicielle/wiki/Documentation-technique#docker)
+- [Docker](https://github.com/vaz8u/prodLogicielle/wiki/Documentation-technique#docker)
 
 ## [Documentation fonctionnelle](https://github.com/vaz8u/prodLogicielle/wiki/Documentation-fonctionnelle/)
 
