@@ -19,6 +19,8 @@ Une des spécifications du cahier des charges était de déployer publiquement l
 
 # Collaboration et Communication
 
+Afin de pouvoir collaborer efficacement pendant le développement de ce projet nous avons décidé d'utiliser Github avec ses fonctionnalités d'issues, de branches, de pull requests, de reviews,... Cela nous a permis au début du projet de découper toutes les spécifications du cahier des charges en différentes issues. Une fois ceci fait, il nous est aisé de nous répartir les tâches et créer une branche pour chaque issue dans le but de pouvoir travailler en parallèle efficacement.
+
 # Réalisations
 - Création d'un repository github (branche main et develop)
 - Mise en place d'une pipeline Github Actions avec Sonarcloud
